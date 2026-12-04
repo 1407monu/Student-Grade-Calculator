@@ -1,6 +1,4 @@
 # Student-Grade-Calculator
-# Student Grade Calculator
-
 ## Project Overview
 The Student Grade Calculator is a beginner-friendly Python application that calculates student academic performance based on marks entered by the user.
 
